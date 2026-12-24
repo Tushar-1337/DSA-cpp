@@ -40,6 +40,7 @@ LeetCode: [Tushar1337](https://leetcode.com/u/Tushar0177/)
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Tushar-1337/DSA-cpp/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Tushar-1337/DSA-cpp/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Tushar-1337/DSA-cpp/tree/master/0283-move-zeroes) |
+| [0643-maximum-average-subarray-i](https://github.com/Tushar-1337/DSA-cpp/tree/master/0643-maximum-average-subarray-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -60,4 +61,8 @@ LeetCode: [Tushar1337](https://leetcode.com/u/Tushar0177/)
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Tushar-1337/DSA-cpp/tree/master/0011-container-with-most-water) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Tushar-1337/DSA-cpp/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
